@@ -1,5 +1,5 @@
 #### Métodos
-* [Métodos de Cadenas](Metodos-de-Cadenas)
+* [Métodos de Cadenas](Métodos-de-Cadenas)
 * [Métodos de Números]()
 -----------
 
