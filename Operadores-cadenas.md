@@ -1,4 +1,5 @@
-Las cadenas pueden ser concatenadas empleando el operador `+`, y replicadas utilizando el operador `*`. Por ejemplo:
+### Operador `+` y `*`
+Las cadenas pueden ser **concatenadas** empleando el operador `+`, y **replicadas** utilizando el operador `*`. Por ejemplo:
 ```
 asterisk = '*'
 plus = "+"
@@ -7,7 +8,35 @@ print(decoration)
 ```
 Salida: `*+*+*+*+*`
 
+### Operador `in` y `not in`
+El operador `in` en cadenas comprueba si el argumento izquierdo (una cadena) se puede encontrar en cualquier lugar dentro del argumento derecho (otra cadena). El resultado es simplemente `True(Verdadero)` o `False(Falso)`.
+
 ### Funciones que aplican para cadenas
+* `len()` devuelve el número de caracteres que contiene el argumento
+* `ord()` retorna el código _ASCII/UNICODE_ de un carácter específico 
+* `chr()` toma un punto de código y devuelve su carácter. 
 * `list()` â crea una lista que consta de todos los caracteres de la cadena.
 * `max()` â encuentra el carácter con el punto de código máximo.
-* `min()` â encuentra el carácter con el punto de código mínimo.
+* `min()` encuentra el elemento mínimo de la secuencia pasada como argumento. `min("aAbByYzZ") -> A`
+
+### Rebanadas
+```
+alpha = "abdefg"
+print(alpha[1:3])
+print(alpha[3:])
+print(alpha[:3])
+print(alpha[3:-2])
+print(alpha[-3:4])
+print(alpha[::2])
+print(alpha[1::2])
+```
+Resultado:
+```
+bd
+efg
+abd
+e
+e
+adf
+beg
+```
