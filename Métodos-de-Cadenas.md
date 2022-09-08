@@ -34,7 +34,15 @@ Salida: `*+*+*+*+*`
 
 
 ### Index()
-Encuentra el índice de una subcadena dada dentro de la cadena.
+Encuentra el índice de una subcadena dada dentro de la cadena. El método devuelve el índice de la primera aparición del argumento
+
+```
+cadena = "aAbByYzZaA"
+cadena.index("b")
+```
+Salida: `2`
+
+Nota: el elemento buscado debe aparecer en la secuencia - su ausencia causará una excepción `ValueError`.
 
 ### capitalize()
 
