@@ -1,3 +1,12 @@
+|Método   |Parámetros  |Descripción   |Ejemplo   |Salida   |
+|---------------|---|---|---|---|
+|`count(ch)`    |   |   |   |   |
+|`capitalize()` |   |   |   |   |
+|`center()`     |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+
 ### Index()
 Encuentra el índice de una subcadena dada dentro de la cadena. El método devuelve el índice de la primera aparición del argumento. Ejemplo
 ```
@@ -17,3 +26,12 @@ cadena = 'aBcD'
 cadena.capitalize()
 ```
 Salida: `'Abcd'`
+
+### count()
+El método `count()` cuenta todas las apariciones del elemento dentro de la secuencia. Ejemplo:
+
+```
+cadena = "abcabcaa"
+print(cadena.count("a"))
+```
+Resultado: `4`
