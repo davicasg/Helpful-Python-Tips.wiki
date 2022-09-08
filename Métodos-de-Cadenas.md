@@ -27,6 +27,14 @@ print(decoration)
 ```
 Salida: `*+*+*+*+*`
 
+### Funciones que aplican para cadenas
+* `list()` â crea una lista que consta de todos los caracteres de la cadena.
+* `max()` â encuentra el carácter con el punto de código máximo.
+* `min()` â encuentra el carácter con el punto de código mínimo.
+
+
+### Index()
+Encuentra el índice de una subcadena dada dentro de la cadena.
 
 ### capitalize()
 
