@@ -1,6 +1,6 @@
 #### Cadenas
-* [Qué son?]()
-* [Operadores en cadenas]()
+* [Qué son?](Cadenas)
+* [Operadores en cadenas](Operadores-cadenas)
 * [Métodos de cadenas](Métodos-de-Cadenas)
 * 
 -----------
