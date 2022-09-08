@@ -1,4 +1,3 @@
-## Métodos de Cadenas
 
 ### capitalize()
 
