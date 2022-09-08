@@ -1,10 +1,28 @@
-|Método   |Parámetros  |Descripción   |Ejemplo   |Salida   |
+|Método         |Parámetros  |Descripción   |Ejemplo   |Salida   |
 |---------------|---|---|---|---|
-|`count(ch)`    |   |   |   |   |
-|`capitalize()` |   |   |   |   |
-|`center()`     |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+|`capitalize()` |   |Convierte la primera letra en mayúscula y las restantes en minúsculas   |   |   |
+|`title()`      |   |Convierte la primera letra de cada palabra en mayúscula   |   |   |
+|`upper()`      |   |convierte todas las letras de la cadena en mayúsculas|   |   |
+|`lower()`      |   |Convierte todas las letras de la cadena en minúsculas   |   |   |
+|`replace()`    |   |   |   |   |
+|`count(ch)`    |   |cuenta las ocurrencias de un carácter dado   |   |   |
+|`find()`       |   |   |   |   |
+|`join()`       |   |Une todos los elementos de una tupla/lista en una cadena.   |   |   |
+|`center()`     |   |centra la cadena dentro de una longitud conocida   |   |   |
+|`lstrip()`     |   |   |   |   |
+|`rfind()`      |   |   |   |   |
+|`rstrip()`     |   |   |   |   |
+|`split()`      |   |   |   |   |
+|`isdigit()`    |   |   |   |   |
+|`strip()`      |   |   |   |   |
+|`swapcase()`   |   |   |   |   |
+|`startswith()` |   |   |   |   |
+|`endswidth()`  |   |   |   |   |
+|`isalnum()`    |   |   |   |   |
+|`isalpha()`    |   |   |   |   |
+|`islower()`    |   |   |   |   |
+|`isspace()`    |   |   |   |   |
+|`isupper()`    |   |   |   |   |
 
 
 ### Index()
