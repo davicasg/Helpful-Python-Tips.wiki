@@ -11,15 +11,15 @@ Salida: `*+*+*+*+*`
 ### Operador `in` y `not in`
 El operador `in` en cadenas comprueba si el argumento izquierdo (una cadena) se puede encontrar en cualquier lugar dentro del argumento derecho (otra cadena). El resultado es simplemente `True(Verdadero)` o `False(Falso)`.
 
-### Funciones que aplican para cadenas
-* `len()` devuelve el número de caracteres que contiene el argumento
-* `ord()` retorna el código _ASCII/UNICODE_ de un carácter específico 
-* `chr()` toma un punto de código y devuelve su carácter. 
-* `list()` â crea una lista que consta de todos los caracteres de la cadena.
-* `max()` â encuentra el carácter con el punto de código máximo.
-* `min()` encuentra el elemento mínimo de la secuencia pasada como argumento. `min("aAbByYzZ") -> A`
+### Indexación y Rebanadas
+Las cadenas de _Python_ son secuencias. Las cadenas no son listas, pero pueden ser tratadas como tal en muchos casos. Por ejemplo:
+```
+the_string = 'silly walks'
+print(the_string[4])
+```
+Salida: `y`
 
-### Rebanadas
+Todo lo que sabes sobre rebanadas es utilizable. Ejemplo:
 ```
 alpha = "abdefg"
 print(alpha[1:3])
@@ -40,3 +40,24 @@ e
 adf
 beg
 ```
+
+### Iterando cadenas
+Es igualmente posible iterar sobre ellas, ejemplo:
+
+```
+the_string = 'silly walks'
+
+for character in the_string:
+    print(character, end=' ')
+```
+```
+Salida: `s i l l y   w a l k s`
+```
+
+### Funciones que aplican para cadenas
+* `len()` devuelve el número de caracteres que contiene el argumento
+* `ord()` retorna el código _ASCII/UNICODE_ de un carácter específico 
+* `chr()` toma un punto de código y devuelve su carácter. 
+* `list()` â crea una lista que consta de todos los caracteres de la cadena.
+* `max()` encuentra el elemento máximo de la secuencia. `max("aAbByYzZ") -> z`
+* `min()` encuentra el elemento mínimo de la secuencia pasada como argumento. `min("aAbByYzZ") -> A`
