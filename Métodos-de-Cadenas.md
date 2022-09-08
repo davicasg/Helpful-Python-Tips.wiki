@@ -3,15 +3,15 @@
 |`capitalize()` |Convierte la primera letra en mayúscula<br> y las restantes en minúsculas   |`'aBcD'.capitalize()`   |`'Abcd'`   |
 |`title()`      |Convierte la primera letra de cada palabra<br> en mayúscula   |`'tEsT sTrinG'.title()`   | `'Test String'`  |
 |`upper()`      |convierte todas las letras de la cadena<br> en mayúsculas|`'woRd'.upper()`   |`'WORD'`   |
-|`lower()`      |Convierte todas las letras de la cadena<br> en minúsculas   |   |   |
-|`swapcase()`   |Convierte mayúsculas por minúsculas y viceversa   |   |   |
-|`replace(a,b)` | Reemplaza una subcadena dada con otra.   |   |   |
-|`count(ch)`    | cuenta las ocurrencias de un carácter dado   |   |   |
-|`"".join([])`  |Une todos los elementos de una tupla/lista<br> en una cadena.   |   |   |
-|`center(num,ch)`     |centra la cadena dentro de una<br> longitud conocida   |   |   |
-|`strip()`      |elimina los espacios en blanco iniciales<br> y finales.   |   |   |
-|`lstrip()`     |elimina los caracteres en blanco al<br> inicio de la cadena   |   |   |
-|`rstrip()`     |elimina los caracteres en blanco al<br> final de la cadena   |   |   |
+|`lower()`      |Convierte todas las letras de la cadena<br> en minúsculas   |`'WORD'.lower()`   |`'word'`   |
+|`swapcase()`   |Convierte mayúsculas por minúsculas y viceversa   |`'tEsTinG'.swapcase()`   |`'TeStINg'`   |
+|`replace(a,b)` | Reemplaza una subcadena dada con otra.   |`'First_case_'.replace("_","*")`   |`'First*case*'`   |
+|`count(ch)`    | cuenta las ocurrencias de un carácter dado   |`'_First_case_'.count("_")`   | `3`  |
+|`join([])`  |Une todos los elementos de una tupla/lista<br> en una cadena.   |`'_'.join(['1','2','3'])`<br>`''.join(['pa','la','bra'])`   |`'1_2_3'`<br> `'palabra'`   |
+|`center(num,ch)`     |centra la cadena dentro de una<br> longitud conocida   |`"["+'Word'.center(12)+"]"`   |`'[   Word    ]'`   |
+|`strip()`      |elimina los espacios en blanco iniciales<br> y finales.   |`"   Words  ".strip()`   |`"Words"`   |
+|`lstrip()`     |elimina los caracteres en blanco al<br> inicio de la cadena   |`"   Words  ".lstrip()`   |`"Words "`    |
+|`rstrip()`     |elimina los caracteres en blanco al<br> final de la cadena   |`"   Words  ".rstrip()`   |`" Words"`   |
 |`index()`      |encuentra una subcadena dada y retorna<br> el índice de la primera aparición   |   |   |
 |`find("",s,f)`       |encuentra una subcadena dada y<br> retorna en índice de la primera aparición  |   |   |
 |`rfind("",s,f)`      |encuentra una subcadena comenzando<br> por el final de la cadena   |   |   |
