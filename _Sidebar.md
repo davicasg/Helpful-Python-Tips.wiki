@@ -3,7 +3,7 @@
 * [Qué son?](Cadenas)
 * [Operadores en cadenas](Operadores-cadenas)
 * [Métodos de cadenas](Métodos-de-Cadenas)
-* 
+* [Comparación](Comparación)
 -----------
 
 #### Numeros (int, float)
