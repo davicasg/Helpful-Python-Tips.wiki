@@ -55,9 +55,9 @@ Salida: `s i l l y   w a l k s`
 ```
 
 ### Funciones que aplican para cadenas
-* `len()` devuelve el número de caracteres que contiene el argumento
+* `len()` devuelve el número de caracteres que contiene el argumento. `len("aAbByYzZ") -> 8`
 * `ord()` retorna el código _ASCII/UNICODE_ de un carácter específico 
 * `chr()` toma un punto de código y devuelve su carácter. 
-* `list()` â crea una lista que consta de todos los caracteres de la cadena.
+* `list()` crea una lista que consta de todos los caracteres de la cadena. `list("aAbByYzZ") -> ['a', 'A', 'b', 'B', 'y', 'Y', 'z', 'Z']`
 * `max()` encuentra el elemento máximo de la secuencia. `max("aAbByYzZ") -> z`
 * `min()` encuentra el elemento mínimo de la secuencia pasada como argumento. `min("aAbByYzZ") -> A`
