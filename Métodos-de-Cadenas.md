@@ -1,21 +1,21 @@
 |Método         |Descripción   |Ejemplo   |Salida   |
 |---------------|---|---|---|
-|`capitalize()` |Convierte la primera letra en mayúscula y las restantes en minúsculas   |   |   |
-|`title()`      |Convierte la primera letra de cada palabra en mayúscula   |   |   |
-|`upper()`      |convierte todas las letras de la cadena en mayúsculas|   |   |
-|`lower()`      |Convierte todas las letras de la cadena en minúsculas   |   |   |
+|`capitalize()` |Convierte la primera letra en mayúscula<br> y las restantes en minúsculas   |`'aBcD'.capitalize()`   |`'Abcd'`   |
+|`title()`      |Convierte la primera letra de cada palabra<br> en mayúscula   |`'tEsT sTrinG'.title()`   | `'Test String'`  |
+|`upper()`      |convierte todas las letras de la cadena<br> en mayúsculas|`'woRd'.upper()`   |`'WORD'`   |
+|`lower()`      |Convierte todas las letras de la cadena<br> en minúsculas   |   |   |
 |`swapcase()`   |Convierte mayúsculas por minúsculas y viceversa   |   |   |
 |`replace(a,b)` | Reemplaza una subcadena dada con otra.   |   |   |
 |`count(ch)`    | cuenta las ocurrencias de un carácter dado   |   |   |
-|`"".join([])`  |Une todos los elementos de una tupla/lista en una cadena.   |   |   |
-|`center(num,ch)`     |centra la cadena dentro de una longitud conocida   |   |   |
-|`strip()`      |elimina los espacios en blanco iniciales y finales.   |   |   |
-|`lstrip()`     |elimina los caracteres en blanco al inicio de la cadena   |   |   |
-|`rstrip()`     |elimina los caracteres en blanco al final de la cadena   |   |   |
-|`index()`      |encuentra una subcadena dada y retorna el índice de la primera aparición   |   |   |
-|`find("",s,f)`       |encuentra una subcadena dada y retorna en índice de la primera aparición  |   |   |
-|`rfind("",s,f)`      |encuentra una subcadena comenzando por el final de la cadena   |   |   |
-|`split(ch)`      |divide la cadena en una subcadena usando un delimitador dado.   |   |   |
+|`"".join([])`  |Une todos los elementos de una tupla/lista<br> en una cadena.   |   |   |
+|`center(num,ch)`     |centra la cadena dentro de una<br> longitud conocida   |   |   |
+|`strip()`      |elimina los espacios en blanco iniciales<br> y finales.   |   |   |
+|`lstrip()`     |elimina los caracteres en blanco al<br> inicio de la cadena   |   |   |
+|`rstrip()`     |elimina los caracteres en blanco al<br> final de la cadena   |   |   |
+|`index()`      |encuentra una subcadena dada y retorna<br> el índice de la primera aparición   |   |   |
+|`find("",s,f)`       |encuentra una subcadena dada y<br> retorna en índice de la primera aparición  |   |   |
+|`rfind("",s,f)`      |encuentra una subcadena comenzando<br> por el final de la cadena   |   |   |
+|`split(ch)`      |divide la cadena en una subcadena usando<br> un delimitador dado.   |   |   |
 |`startswith(ch)` |¿La cadena comienza con una subcadena determinada?     |   |   |
 |`endswidth(ch)`  |¿La cadena termina con una subcadena determinada?      |   |   |
 |`isalnum()`    |¿La cadena consta solo de letras y dígitos?      |   |   |
