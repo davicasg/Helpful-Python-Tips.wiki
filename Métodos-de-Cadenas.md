@@ -17,6 +17,16 @@ o
 cadena
 """
 ```
+## Operando cadenas
+Las cadenas pueden ser concatenadas empleando el operador `+`, y replicadas utilizando el operador `*`. Por ejemplo:
+```
+asterisk = '*'
+plus = "+"
+decoration = (asterisk + plus) * 4 + asterisk
+print(decoration)
+```
+Salida: `*+*+*+*+*`
+
 
 ### capitalize()
 
