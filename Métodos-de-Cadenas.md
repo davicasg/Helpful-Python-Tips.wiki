@@ -17,7 +17,7 @@
 |`rfind("",s,f)`      |encuentra una subcadena comenzando<br> por el final de la cadena   |   |   |
 |`split(ch)`      |divide la cadena en una subcadena usando<br> un delimitador dado.   |   |   |
 |`startswith(ch)` |¿La cadena comienza con una subcadena determinada?     |   |   |
-|`endswidth(ch)`  |¿La cadena termina con una subcadena determinada?      |   |   |
+|`endswith(ch)`  |¿La cadena termina con una subcadena determinada?      |   |   |
 |`isalnum()`    |¿La cadena consta solo de letras y dígitos?      |   |   |
 |`isdigit()`    |¿La cadena consta solo de dígitos?      |   |   |
 |`isalpha()`    |¿La cadena consta solo de letras?      |   |   |
