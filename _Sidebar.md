@@ -1,18 +1,19 @@
-#### Cadenas
+## Tipos de datos
+#### Cadenas (str)
 * [Qué son?](Cadenas)
 * [Operadores en cadenas](Operadores-cadenas)
 * [Métodos de cadenas](Métodos-de-Cadenas)
 * 
 -----------
 
-#### New Item
+#### Numeros (int, float)
 *
 *
 *
 -----------
 
-#### New item
+#### Lógicos (Boolean)
 *
 *
-*
-*
+
+#### Estructuras (Listas, tuplas y diccionarios)
