@@ -61,3 +61,4 @@ Salida: `s i l l y   w a l k s`
 * `list()` crea una lista que consta de todos los caracteres de la cadena. `list("aAbByYzZ") -> ['a', 'A', 'b', 'B', 'y', 'Y', 'z', 'Z']`
 * `max()` encuentra el elemento máximo de la secuencia. `max("aAbByYzZ") -> z`
 * `min()` encuentra el elemento mínimo de la secuencia pasada como argumento. `min("aAbByYzZ") -> A`
+* `sorted([])` es posible ordenar una lista que contiene **SOLO** cadenas, útiles para ordenar listas de nombres, productos, ciudades, etc. 
