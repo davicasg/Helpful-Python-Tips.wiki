@@ -1,6 +1,6 @@
-Las cadenas en _Python_ pueden ser comparadas usando el mismo conjunto de operadores que se emplean con los números.
+Las cadenas en _Python_ pueden ser comparadas usando el mismo conjunto de operadores que se emplean con los números. Las cadenas se pueden comparar con otras cadenas utilizando operadores de comparación generales, pero compararlas con números no da un resultado razonable, porque ninguna cadena puede ser igual a ningún otro número.
 
-Observa estos operadores que también sirven para comparar cadenas:
+Los siguientes operadores también sirven para comparar cadenas:
 
 * `==`
 * `!=`
