@@ -8,9 +8,7 @@
 
 #### Números
 * [Enteros (`int`)](Números-enteros)
-* [Flotantes (`float`)]()
-* [Octales (`0o`)]()
-* [Hexadecimales (`0x`)]()
+* [Flotantes (`float`)](Números-flotantes)
 -----------
 
 #### Lógicos (Boolean)
