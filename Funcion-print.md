@@ -5,4 +5,17 @@ Para llamar a una función (**invocación de función**), debe utilizarse el nom
 
 En las cadenas de Python, la barra diagonal inversa (`\`) es un carácter especial que anuncia que el siguiente carácter tiene un significado diferente, por ejemplo, `\n` (el carácter de nueva línea) comienza una nueva línea de salida.
 
-Los parámetros `end` y `sep` se pueden usar para dar formato la salida de la función `print()`. El parámetro `sep` especifica el separador entre los argumentos emitidos (por ejemplo, `print("H", "E", "L", "L", "O", sep="-")`, mientras que el parámetro `end` especifica que imprimir al final de la declaración de impresión.
+Los parámetros `end` y `sep` se pueden usar para dar formato la salida de la función `print()`. El parámetro `sep` especifica el separador entre los argumentos emitidos, mientras que el parámetro `end` especifica que imprimir al final de la declaración de impresión.
+
+Ejemplo: 
+```
+print("H", "E", "L", "L", "O", sep="-")
+print("Hello", end=". ")
+print('Hello again')
+```
+
+Salida:
+```
+H-E-L-L-O
+Hello.Hello again
+```
