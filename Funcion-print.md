@@ -7,14 +7,14 @@ En las cadenas de Python, la barra diagonal inversa (`\`) es un carácter especi
 
 Los parámetros `end` y `sep` se pueden usar para dar formato la salida de la función `print()`. El parámetro `sep` especifica el separador entre los argumentos emitidos, mientras que el parámetro `end` especifica que imprimir al final de la declaración de impresión.
 
-Ejemplo: 
+**Ejemplo:** 
 ```
 print("H", "E", "L", "L", "O", sep="-")
 print("Hello", end=". ")
 print('Hello again')
 ```
 
-Salida:
+**Salida:**
 ```
 H-E-L-L-O
 Hello.Hello again
