@@ -1,0 +1,3 @@
+## Flotantes
+
+Los números de tipo flotante representan y almacenan los números que tienen una parte decimal no vacía. Para escribir un número flotante en _Python_ se debe emplear el punto `.`, y NO una coma `,`, para separar la parte entera y la parte decimal. El número **cero punto cuatro** puede ser escrito en _Python_ como `0.4` o `.4`, ambas son válidas. Por lo tanto, el número **cuatro punto cero** se puede escribir como `4.0` o `4.`
