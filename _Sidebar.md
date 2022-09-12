@@ -6,9 +6,9 @@
 * [Comparación](Comparación)
 -----------
 
-#### Numeros (int, float)
-*
-*
+#### Números
+* [Enteros (`int`)]()
+* [Flotantes (`float`)]()
 *
 -----------
 
