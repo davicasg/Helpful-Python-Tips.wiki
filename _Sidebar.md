@@ -7,7 +7,7 @@
 -----------
 
 #### Números
-* [Enteros (`int`)]()
+* [Enteros (`int`)](Números-enteros)
 * [Flotantes (`float`)]()
 * [Octales (`0o`)]()
 * [Hexadecimales (`0x`)]()
