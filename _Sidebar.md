@@ -15,5 +15,9 @@
 #### Lógicos (Boolean)
 *
 *
+----------
+
 
 #### Estructuras (Listas, tuplas y diccionarios)
+
+* [Función `print()`]()
