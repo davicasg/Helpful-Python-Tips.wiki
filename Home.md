@@ -1,4 +1,4 @@
-# Welcome to the python-certification wiki!
+# Welcome to the Helpful Python Tips wiki!
 
 Este es un espacio donde se pretende resaltar los temas más importantes y de mayor utilidad del lenguaje de programación Python. Sirve como guía de estudio para obtener las certificaciones otorgadas por _Python Institute_ :
 
