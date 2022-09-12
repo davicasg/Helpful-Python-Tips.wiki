@@ -20,4 +20,4 @@
 
 #### Estructuras (Listas, tuplas y diccionarios)
 
-* [Función `print()`]()
+* [Función `print()`](Funcion-print)
