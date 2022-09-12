@@ -1,5 +1,5 @@
 ## Tipos de datos
-#### Cadenas (str)
+#### Cadenas (`str`)
 * [Qué son?](Cadenas)
 * [Operadores en cadenas](Operadores-cadenas)
 * [Métodos de cadenas](Métodos-de-Cadenas)
