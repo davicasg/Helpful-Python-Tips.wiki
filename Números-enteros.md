@@ -10,5 +10,6 @@ o
 ```
 11111111
 ```
+Lo anterior aplica para los enteros negativos: `-11111111` o `-11_111_111`
 
 **Nota:** Es claro que la separación de miles no es posible hacerla con espacios `11 111 111` con puntos `11.111.111` o comas `11,111,111` como se haría en lenguaje natural, _Python_ no acepta estas cosas. Para ello, _Python_ utiliza el guion bajo `_` en los literales numéricos.
