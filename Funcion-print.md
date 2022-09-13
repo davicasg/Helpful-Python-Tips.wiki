@@ -1,4 +1,6 @@
-## Función `print()`
+## Función `print()` e `input()`
+
+### `print()`
 La función `print()` es una función integrada, imprime/envía un mensaje específico a la pantalla/ventana de consola.
 
 Para llamar a una función (**invocación de función**), debe utilizarse el nombre de la función seguido de un paréntesis. Puedes pasar argumentos a una función colocándolos dentro de los paréntesis. Se Deben separar los argumentos con una coma, por ejemplo, `print("¡Hola,", "Mundo!")`. Una función `print()` "vacía" imprime una línea vacía a la pantalla.
@@ -19,3 +21,12 @@ print('Hello again')
 H-E-L-L-O
 Hello.Hello again
 ```
+### `input()`
+La función `input()` viene con un parámetro inicial: un mensaje de tipo cadena para el usuario. Permite escribir un mensaje antes de la entrada del usuario, por ejemplo:
+
+```
+name = input("Ingresa tu nombre: ")
+print("Hola, " + name + ". ¡Un gusto conocerte!")
+```
+
+Cuando la función `input()` es llamada o invocada, el flujo del programa se detiene, el símbolo del cursor se mantiene parpadeando (le está indicando al usuario que tome acción ya que la consola está en modo de entrada) hasta que el usuario haya ingresado un dato y/o haya presionado la tecla Enter.
