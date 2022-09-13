@@ -19,6 +19,6 @@
 * [Listas `list()`]()
 * [Tuplas `tuple()`]()
 ----------
-* [Condicionales]()
+* [Condicionales](Condicionales)
 * [Bucles]()
 * [Función `print()` e `input()`](Funcion-print)
