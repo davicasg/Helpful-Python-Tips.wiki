@@ -10,6 +10,16 @@ Se comenzará con los operadores que están asociados con las operaciones aritm�
 
 `+, -, *, /, //, %, **`
 
+## Operadores de Comparación
+
+| Operador | Descripción                                                 | Ejemplo |
+|----------|-------------------------------------------------------------|---------|
+| `==`     | Devuelve `True` si ambos operandos son iguales              |         |
+| `!=`     | Devuelve `True` si los operandos no son iguales             |         |
+| `>`      | `True` si el operando izquierdo es mayor al derecho         |         |
+| `<`      | `True` si el operando izquierdo es mejor al derecho         |         |
+| `>=`     | `True` si el operando izquierdo es igual o mayor al derecho |         |
+| `<=`     | `True` si el operando izquierdo es menor o igual al derecho |         |
 
 ## Operadores y sus prioridades
 
