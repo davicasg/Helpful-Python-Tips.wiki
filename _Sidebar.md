@@ -17,4 +17,4 @@
 
 #### Estructuras (Listas, tuplas y diccionarios)
 
-* [Función `print()`](Funcion-print)
+* [Función `print()` e `input()`](Funcion-print)
