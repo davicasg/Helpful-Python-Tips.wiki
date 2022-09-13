@@ -38,3 +38,25 @@ La ejecución de `if-else` es la siguiente:
 * Si la condición se evalúa como `True` (su valor no es igual a cero), la instrucción `perform_if_condition_true` se ejecuta, y la sentencia condicional llega a su fin.
 Si la condición se evalúa como `False` (es igual a cero), la instrucción `perform_if_condition_false` se ejecuta, y la sentencia condicional llega a su fin.
 
+### Sentencia `elif`
+
+Un caso especial presenta otra nueva palabra clave de _Python_: `elif`. Como probablemente sospechas, es una forma más corta de `else-if`.`elif` se usa para verificar más de una condición, y para detener cuando se encuentra la primera sentencia verdadera.
+
+```
+if true_or_false_condition:
+    perform_if_condition_true
+elif true_or_false_condition:
+    perform_if_condition_true
+else:
+    perform_if_condition_false
+```
+
+La forma de ensamblar las siguientes sentencias `if-elif-else` a veces se denomina cascada.
+
+Se debe prestar atención adicional a este caso:
+
+* No debes usar `else` sin un `if` precedente.
+* `else` siempre es la última rama de la cascada, independientemente de si has usado `elif` o no.
+* `else` es una parte opcional de la cascada, y puede omitirse.
+* Si hay una rama `else` en la cascada, solo se ejecuta una de todas las ramas.
+* Si no hay una rama `else`, es posible que no se ejecute ninguna de las opciones disponibles.
