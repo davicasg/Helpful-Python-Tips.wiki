@@ -14,7 +14,11 @@
 #### Lógicos
 * [Booleanos](Booleanos)
 ----------
-
-#### Estructuras (Listas, tuplas y diccionarios)
-
+## Estructuras
+* [Diccionarios `dict()`]()
+* [Listas `list()`]()
+* [Tuplas `tuple()`]()
+----------
+* [Condicionales]()
+* [Bucles]()
 * [Función `print()` e `input()`](Funcion-print)
