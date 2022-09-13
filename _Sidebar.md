@@ -1,5 +1,6 @@
 ## Tipos de datos
 * [Literales](Literales)
+* [Operadores](Operadores)
 #### Cadenas (`str`)
 * [Qué son?](Cadenas)
 * [Operadores en cadenas](Operadores-cadenas)
@@ -11,6 +12,7 @@
 #### Lógicos
 * [Booleanos](Booleanos)
 ----------
+* [Variables](Variables)
 #### Estructuras (Listas, tuplas y diccionarios)
 
 * [Función `print()`](Funcion-print)
