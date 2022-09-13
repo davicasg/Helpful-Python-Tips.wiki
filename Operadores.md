@@ -21,6 +21,17 @@ Se comenzará con los operadores que están asociados con las operaciones aritm�
 | `>=`     | `True` si el operando izquierdo es igual o mayor al derecho |         |
 | `<=`     | `True` si el operando izquierdo es menor o igual al derecho |         |
 
+
+## Operadores Lógicos
+Está claro que _Python_ debe tener operadores para construir conjunciones y disyunciones. Sin ellos, el poder expresivo del lenguaje se debilitaría sustancialmente. Se llaman operadores lógicos.
+* `and`: si ambos operandos son verdaderos, la condición es verdadera,
+* `or`: si alguno de los operandos es verdadero, la condición es verdadera
+* `not`: devuelve `False` si el resultado es verdadero y devuelve `True` si es falso
+
+## Operadores bit a bit
+`& | ^` 
+
+
 ## Operadores y sus prioridades
 
 _Python_ define la jerarquía de todos los operadores, y asume que los operadores de mayor jerarquía deben realizar sus operaciones antes que los de menor jerarquía.
