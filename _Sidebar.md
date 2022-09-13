@@ -14,15 +14,15 @@
 #### Lógicos
 * [Booleanos](Booleanos)
 #### Datos complejos
-* [Diccionarios `dict()`]()
-* [Listas `list()`]()
-* [Tuplas `tuple()`]()
+* [Diccionarios `dict()`](Diccionarios)
+* [Listas `list()`](Listas)
+* [Tuplas `tuple()`](Tuplas)
 
 ## Estructuras de control de flujo
 * [Condicionales](Condicionales)
 * [Bucles](Bucles)
-* [Bucle `while`]()
-* [Ciclo `for`]()
+* [Bucle `while`](while)
+* [Ciclo `for`](for)
 
 ## Funciones
 * [Función `print()` e `input()`](Funcion-print)
