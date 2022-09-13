@@ -1,9 +1,9 @@
-## Tipos de datos
+## Datos
 * [Literales](Literales)
 * [Operadores](Operadores)
 * [Variables](Variables)
 * [Conversión de datos](Conversion-de-datos)
-#### Cadenas (`str`)
+#### Cadenas
 * [Qué son?](Cadenas)
 * [Operadores en cadenas](Operadores-cadenas)
 * [Métodos de cadenas](Métodos-de-Cadenas)
@@ -13,7 +13,7 @@
 * [Flotantes (`float`)](Números-flotantes)
 #### Lógicos
 * [Booleanos](Booleanos)
-#### Datos complejos
+#### Colecciones de datos
 * [Diccionarios `dict()`](Diccionarios)
 * [Listas `list()`](Listas)
 * [Tuplas `tuple()`](Tuplas)
