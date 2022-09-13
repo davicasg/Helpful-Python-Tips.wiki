@@ -13,8 +13,7 @@
 * [Flotantes (`float`)](Números-flotantes)
 #### Lógicos
 * [Booleanos](Booleanos)
-----------
-## Estructuras
+#### Datos complejos
 * [Diccionarios `dict()`]()
 * [Listas `list()`]()
 * [Tuplas `tuple()`]()
@@ -22,4 +21,8 @@
 ## Estructuras de control de flujo
 * [Condicionales](Condicionales)
 * [Bucles](Bucles)
+* [Bucle `while`]()
+* [Ciclo `for`]()
+---------
+## Funciones
 * [Función `print()` e `input()`](Funcion-print)
