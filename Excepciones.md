@@ -34,9 +34,9 @@ Puedes utilizar varios bloques `except` dentro de una sentencia `try`, y especif
 ```
 try:
     # instructions
-except ValueError:
+except Except_1:
     pass
-except ZeroDivisionError:
+except Except_2:
     pass
 except:
    pass
@@ -46,7 +46,7 @@ También puedes especificar y manejar múltiples excepciones integradas dentro d
 ```
 try:
     # instructions
-except (ValueError, ZeroDivisionError):
+except (Except_1, Except_2):
     pass
 except:
    pass
