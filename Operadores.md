@@ -29,8 +29,13 @@ Está claro que _Python_ debe tener operadores para construir conjunciones y dis
 * `not`: devuelve `False` si el resultado es verdadero y devuelve `True` si es falso
 
 ## Operadores bit a bit
-`& | ^` 
 
+* `&` requiere exactamente dos 1's para proporcionar 1 como resultado.
+* `|` requiere al menos un 1 para proporcionar 1 como resultado.
+* `^` requiere exactamente un 1 para proporcionar 1 como resultado.
+* `~` retorna 1 si la entrada es 0 y 0 si la entrada es 1
+* `>>` hace un desplazamiento bit a bit a la derecha
+* `<<` hace un desplazamiento bit a bit a la izquierda
 
 ## Operadores y sus prioridades
 
