@@ -1,4 +1,6 @@
 ## Tipos de datos
+* [Literales](Literales)
+
 #### Cadenas (`str`)
 * [Qué son?](Cadenas)
 * [Operadores en cadenas](Operadores-cadenas)
@@ -12,7 +14,7 @@
 -----------
 
 #### Lógicos
-* [Booleanos]()
+* [Booleanos](Booleanos)
 ----------
 
 
