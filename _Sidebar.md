@@ -11,9 +11,8 @@
 * [Flotantes (`float`)](Números-flotantes)
 -----------
 
-#### Lógicos (Boolean)
-*
-*
+#### Lógicos
+* [Booleanos]()
 ----------
 
 
