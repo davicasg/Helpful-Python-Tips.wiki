@@ -1,6 +1,6 @@
 
 ### Sentencia `if`
-Cuando deseas ejecutar algún código solo si se cumple una determinada condición, para tomar tales decisiones, _Python_ ofrece una instrucción especial. Debido a su naturaleza y su aplicación, se denomina **instrucción condicional** (o sentencia condicional).
+Cuando deseas ejecutar algún código solo si se cumple una determinada condición,  _Python_ ofrece una instrucción especial. Debido a su naturaleza y su aplicación, se denomina **instrucción condicional** (o sentencia condicional).
 
 ```
 if true_or_not:
