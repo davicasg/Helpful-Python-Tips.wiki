@@ -11,12 +11,53 @@ Se comenzará con los operadores que están asociados con las operaciones aritm�
 `+, -, *, /, //, %, **`
 
 
-**Operadores y sus prioridades**
+## Operadores y sus prioridades
 
 _Python_ define la jerarquía de todos los operadores, y asume que los operadores de mayor jerarquía deben realizar sus operaciones antes que los de menor jerarquía.
 
-**Operadores y sus enlaces**
+## Operadores y sus enlaces
 
 El enlace de un operador determina el orden en que se computan las operaciones de los operadores con la misma prioridad, los cuales se encuentran dentro de una misma expresión.
 
 La mayoría de los operadores de Python tienen un enlazado hacia la izquierda, lo que significa que el cálculo de la expresión es realizado de izquierda a derecha.
+
+## Operadores Abreviados
+
+Es tiempo de explicar el siguiente conjunto de operadores que harán la vida del programador/desarrollador más fácil. Muy seguido, se desea utilizar la misma variable al lado derecho y al lado izquierdo del operador `=`.
+
+Por ejemplo, si se necesita calcular una serie de valores sucesivos de la potencia de 2, se puede usar el siguiente código:
+
+```
+x = x + 2
+```
+
+Python ofrece una manera más corta de escribir operaciones como estas, lo cual se puede codificar de la siguiente manera:
+
+```
+x *= 2
+sheep += 1
+```
+A continuación se intenta presentar una descripción general para este tipo de operaciones.
+
+Si `op` es un operador de dos argumentos (esta es una condición muy imporante) y el operador es utilizado en el siguiente contexto:
+```
+variable = variable op expresión
+```
+
+Puede ser simplificado como:
+```
+variable op= expresión
+```
+
+Observa los siguientes ejemplos:
+```
+i = i + 2 * j ⇒ i += 2 * j
+
+var = var / 2 ⇒ var /= 2
+
+rem = rem % 10 ⇒ rem %= 10
+
+j = j - (i + var + rem) ⇒ j -= (i + var + rem)
+
+x = x ** 2 ⇒ x **= 2
+```
