@@ -26,3 +26,6 @@
 
 ## Funciones
 * [Función `print()` e `input()`](Funcion-print)
+
+## Errores
+* [Excepciones](Excepciones)
