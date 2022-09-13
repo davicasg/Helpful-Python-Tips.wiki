@@ -55,8 +55,10 @@ except:
 ### Algunas excepciones integradas en _Python_:
 
 1. `ZeroDivisionError`: operaciones que provoquen una división en la que el divisor es cero o no se puede distinguir de cero. En _Python_ hay más de un operador que puede generar esta excepción: `/`, `//` y `%`
-2. `ValueError`: en general cuando una función (como `int()` o `float()`) reciben un argumento de un tipo adecuado, pero su valor es inaceptable
+2. `ValueError`: en general, cuando una función (como `int()` o `float()`) reciben un argumento de un tipo adecuado, pero su valor es inaceptable
 3. `TypeError`: cuando se intenta aplicar un dato cuyo tipo no se puede aceptar en el contexto actual
 4. `AttributeError`: cuando se intenta activar un método que no existe en un elemento con el que se está tratando
 5. `SyntaxError`: cuando el control llega a una línea de código que viola la gramática de _Python_
+7. `IndexError`: cuando se intenta acceder a un índice que no existe en un iterable
 6. `KeyboardInterrupt`: se genera cuando el usuario presiona la tecla de interrupción (CTRL-C o Eliminar)
+
