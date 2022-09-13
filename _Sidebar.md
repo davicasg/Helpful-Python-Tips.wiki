@@ -29,3 +29,4 @@
 
 ## Errores
 * [Excepciones](Excepciones)
+* [Jerarquía de las excepciones]()
