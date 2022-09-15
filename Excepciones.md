@@ -68,3 +68,18 @@ Algunas de las excepciones integradas son más generales (incluyen otras excepci
 
 <img width="366" alt="exceptions" src="https://user-images.githubusercontent.com/25800732/190515042-0f4ca41f-7563-4e0a-bb65-746f67cd68ab.png">
 
+### Instruccion `raise`
+
+La instrucción `raise` genera la excepción especificada denominada `exc` como si fuese generada de manera natural:
+
+```
+raise exc
+```
+
+**Nota:** `raise` es una palabra clave reservada.
+
+La instrucción te permite:
+
+* **Simular excepciones** reales.
+* Parcialmente, **manejar una excepción** y hacer que otra parte del código sea responsable de completar el manejo.
+
