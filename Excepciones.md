@@ -59,8 +59,12 @@ except:
 3. `TypeError`: cuando se intenta aplicar un dato cuyo tipo no se puede aceptar en el contexto actual
 4. `AttributeError`: cuando se intenta activar un método que no existe en un elemento con el que se está tratando
 5. `SyntaxError`: cuando el control llega a una línea de código que viola la gramática de _Python_
-7. `IndexError`: cuando se intenta acceder a un índice que no existe en un iterable
-6. `KeyboardInterrupt`: se genera cuando el usuario presiona la tecla de interrupción (CTRL-C o Eliminar)
+6. `IndexError`: cuando se intenta acceder a un índice que no existe en un iterable
+7. `KeyboardInterrupt`: se genera cuando el usuario presiona la tecla de interrupción (CTRL-C o Eliminar)
+8. `ArithmeticError`: excepción abstracta que incluye todas las excepciones causadas por operaciones aritméticas como división cero o dominio inválido de un argumento
+9. `AssertionError`: generada por la instrucción `assert` cuando su argumento se evalúa a `False` (falso), `None` (ninguno), `0`, o una cadena vacía.
+10. `LookupError`: excepción abstracta que incluye todas las excepciones causadas por errores resultantes de referencias no válidas a diferentes colecciones (listas, diccionarios, tuplas, etc.).
+11. `KeyError`: se genera cuando intentas acceder al elemento inexistente de una colección (por ejemplo, el elemento de un diccionario).
 
 _Python 3_ define 63 excepciones integradas, y todas ellas forman una jerarquía en forma de árbol, aunque el árbol es un poco extraño, ya que su raíz se encuentra en la parte superior.
 
@@ -68,7 +72,7 @@ Algunas de las excepciones integradas son más generales (incluyen otras excepci
 
 <img width="366" alt="exceptions" src="https://user-images.githubusercontent.com/25800732/190515042-0f4ca41f-7563-4e0a-bb65-746f67cd68ab.png">
 
-### Instruccion `raise`
+### Instrucción `raise`
 
 La instrucción `raise` genera la excepción especificada denominada `exc` como si fuese generada de manera natural:
 
@@ -101,3 +105,6 @@ assert expression
 * Puedes ponerlo en la parte del código donde quieras estar absolutamente a salvo de datos incorrectos, y donde no estés absolutamente seguro de que los datos hayan sido examinados cuidadosamente antes (por ejemplo, dentro de una función utilizada por otra persona).
 * El generar una excepción `AssertionError` asegura que tu código no produzca resultados no válidos y muestra claramente la naturaleza de la falla.
 * Las aserciones no reemplazan las excepciones ni validan los datos, son suplementos.
+
+
+Por el momento, si deseas obtener más información sobre las excepciones por tu cuenta, consulta la Biblioteca Estándar de _Python_ en https://docs.python.org/3.6/library/exceptions.html.
