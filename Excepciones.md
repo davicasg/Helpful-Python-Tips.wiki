@@ -52,7 +52,7 @@ except:
    pass
 ```
 
-### Algunas excepciones integradas en _Python_:
+### Algunas de las excepciones integradas más comunes en _Python_:
 
 1. `ZeroDivisionError`: operaciones que provoquen una división en la que el divisor es cero o no se puede distinguir de cero. En _Python_ hay más de un operador que puede generar esta excepción: `/`, `//` y `%`
 2. `ValueError`: en general, cuando una función (como `int()` o `float()`) reciben un argumento de un tipo adecuado, pero su valor es inaceptable
@@ -61,4 +61,10 @@ except:
 5. `SyntaxError`: cuando el control llega a una línea de código que viola la gramática de _Python_
 7. `IndexError`: cuando se intenta acceder a un índice que no existe en un iterable
 6. `KeyboardInterrupt`: se genera cuando el usuario presiona la tecla de interrupción (CTRL-C o Eliminar)
+
+_Python 3_ define 63 excepciones integradas, y todas ellas forman una jerarquía en forma de árbol, aunque el árbol es un poco extraño, ya que su raíz se encuentra en la parte superior.
+
+Algunas de las excepciones integradas son más generales (incluyen otras excepciones) mientras que otras son completamente concretas (solo se representan a sí mismas). Podemos decir que cuanto más cerca de la raíz se encuentra una excepción, más general (abstracta) es. A su vez, las excepciones ubicadas en los extremos del árbol (podemos llamarlas hojas) son concretas.
+
+<img width="366" alt="exceptions" src="https://user-images.githubusercontent.com/25800732/190515042-0f4ca41f-7563-4e0a-bb65-746f67cd68ab.png">
 
