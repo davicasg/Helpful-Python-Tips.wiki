@@ -83,3 +83,21 @@ La instrucción te permite:
 * **Simular excepciones** reales.
 * Parcialmente, **manejar una excepción** y hacer que otra parte del código sea responsable de completar el manejo.
 
+### Instrucción `assert`
+otra instrucción de _Python_, llamada `assert` (afirmar). Esta es una palabra clave reservada.
+
+```
+assert expression
+```
+¿Cómo funciona?
+
+* Se evalúa la expresión.
+* Si la expresión se evalúa como `True` (Verdadera), o un valor numérico distinto de cero, o una cadena no vacía, o cualquier otro valor diferente de `None`, no hará nada más.
+* De lo contrario, automáticamente e inmediatamente se genera una excepción llamada `AssertionError` (en este caso, decimos que la afirmación ha fallado).
+
+
+¿Cómo puede ser utilizada?
+
+* Puedes ponerlo en la parte del código donde quieras estar absolutamente a salvo de datos incorrectos, y donde no estés absolutamente seguro de que los datos hayan sido examinados cuidadosamente antes (por ejemplo, dentro de una función utilizada por otra persona).
+* El generar una excepción `AssertionError` asegura que tu código no produzca resultados no válidos y muestra claramente la naturaleza de la falla.
+* Las aserciones no reemplazan las excepciones ni validan los datos, son suplementos.
