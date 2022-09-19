@@ -7,7 +7,9 @@
 |`Ctrl + Shift + L`     | Selecciona todas las palabras coincidentes |Visual Studio Code |
 |`Ctrl + Atl + 🡡/🡣`    | Crear cursores                             |Visual Studio Code |
 |`Ctrl + Shift + Ñ`     |Abrir terminal                              |Visual Studio Code |
-|`Shift + Alt + 🡡/🡣`  |Copiar linea                                |Visual Studio Code |
+|`Shift + Alt + 🡡/🡣`   |Copiar linea                                |Visual Studio Code |
+|`Ctrl + Shift + P`     |Muestra la paleta de comandos               |Visual Studio Code|
+|`Ctrl + L`             |Selecciona la linea actual              |Visual Studio Code|
 |`git add .`            |Agregar archivos al area de trabajo  |Git|
 |`git commit -m "comments"`|  |Git|
 |`git push`            | Publicar cambios en el repo remoto  |Git|
@@ -24,3 +26,4 @@
 |`npm install`|Instala todas las depencias del `package.json`  |npm|
 |`ng serve -o`|Levanta el servidor |Angular|
 |`npm run watch`|Levanta servidor de desarrollo  |React|
+
