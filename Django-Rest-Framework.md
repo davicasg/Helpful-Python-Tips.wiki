@@ -16,4 +16,4 @@ Install DRF with the command:
 
 ## Create a Django Rest Project
 
-`django-admin startup <name_project>`
+`django-admin startapp <name_project>`
