@@ -2,7 +2,7 @@
 
 Create a virtual environment with `virtualenv` python library
 
-`virtualenv <name_virtualenv> -p python<x.x>`
+`virtualenv virtualenv_name -p python3.x`
 
 Go to virtualenv project and activate
 
@@ -16,4 +16,15 @@ Install DRF with the command:
 
 ## Create a Django Rest Project
 
-`django-admin startapp <name_project>`
+Like in Django Framework, you should create apps, like that: 
+
+`django-admin startapp project_name`
+
+Don’t forget to add DRF to `settings.py`:
+
+```
+INSTALLED_APPS = (
+          ...  
+     'rest_framework',
+)
+```
